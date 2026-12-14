@@ -1,0 +1,7 @@
+node_modules/
+*.log
+deploy/
+__pycache__/
+.pytest_cache/
+SUBMISSION.md
+PROGRESS.md
