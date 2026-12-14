@@ -53,6 +53,18 @@ reason is display-only and never compared. Sponsor, researcher,
 challenger, and fetched page text are fenced as untrusted data in every
 prompt, with explicit instruction-ignoring rules.
 
+## Deployed demo (Studionet)
+
+- Contract: `0xFAE32DE91B9e183FEb9bC392e7042516F90B5b13`
+- Explorer: https://explorer-studio.genlayer.com/address/0xFAE32DE91B9e183FEb9bC392e7042516F90B5b13
+- 8 bounties, 7 reports, every verdict path exercised, final contract
+  balance 0 GEN. Evidence pages for the overturn path live in `evidence/`;
+  other paths use the stable example.com/.org/.net reserved-domain pages
+  with criteria written against their known text. The demo needed two
+  resume scripts (`scripts/resume-demo*.mjs`) after an example.com
+  unknown-path quirk and a transient Studionet RPC HTML error; both are
+  kept in the repo and documented in their headers.
+
 ## Layout
 
 - `contracts/replifund.py` — the Intelligent Contract (pinned GenVM runner)
